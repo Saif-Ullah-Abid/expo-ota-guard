@@ -1,0 +1,28 @@
+{
+  "name": "expo-ota-guard",
+  "version": "0.1.0",
+  "description": "Safe staged rollouts and automatic rollback for Expo OTA updates (expo-updates), based on real crash-free session health.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "TS_NODE_PROJECT=tsconfig.test.json node -r ts-node/register --test tests/*.test.ts"
+  },
+  "keywords": [
+    "expo",
+    "expo-updates",
+    "eas-update",
+    "react-native",
+    "ota",
+    "staged-rollout",
+    "rollback",
+    "mobile-ci-cd"
+  ],
+  "author": "Saif Ullah Abid",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^22.0.0"
+  }
+}
